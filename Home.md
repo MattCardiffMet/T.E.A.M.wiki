@@ -7,6 +7,6 @@ Welcome to the Totally Awesome, Epic Makers (T.E.A.M) repository wiki for the Ra
 | Matthew |  MattCardiffMet | Level Designer |
 | Leonid | TBA | Gameworld Design|
 | Will | TBA | Lead Programmer |
-| Daniel |   TBA   | Lead Asset developer |
+| Daniel |NotaProGamer2828| Lead Asset developer |
 | Phill | TBA | Generalist |
 

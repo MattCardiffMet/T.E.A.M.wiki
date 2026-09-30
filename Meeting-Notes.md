@@ -1,1 +1,20 @@
 ## 28/09/2026
+
+Discussed the assignment brief amongst the group, and discussed with Simon Scarle that we must create a Github for our Rapid Alpha Development Prototype (RaD).
+
+<u>Concrete Descisions</u>
+* Using Godot for Alpha
+* Establish contact over discord
+
+<u>Plan for development</u>
+1. Go over old code from previous projects to see what can be recycled
+1. Use Godot to make the RaD prototype
+    * Prototype has Tutorial/Showcase and a First level
+1. Identify what features are used in Godot 
+1. Create a level editor in the in-house engine
+1. Recreate the Godot Maps with the Level Editor
+
+<u>By Next Week</u>
+* Collect all code from previous assignments ot see what's seful
+* Have  everyone install Godot v4.6.3 on their home devices
+* Have everyone comfortable to begin creation of the RaD project

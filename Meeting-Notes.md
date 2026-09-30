@@ -11,7 +11,7 @@ Discussed the assignment brief amongst the group, and discussed with Simon Scarl
 1. Use Godot to make the RaD prototype
     * Prototype has Tutorial/Showcase and a First level
 1. Identify what features are used in Godot 
-1. Create a level editor in the in-house engine
+1. Create a level editor in the in-house engine once received
 1. Recreate the Godot Maps with the Level Editor
 
 <u>By Next Week</u>

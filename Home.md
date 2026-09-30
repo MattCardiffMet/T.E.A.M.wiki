@@ -21,10 +21,10 @@ An in-house engine allows us to borrow only the essential library-based APIs we 
 | Name   |Github Handle |      Role|
 |:----------|:-------------:|:------:|
 | Matthew |  MattCardiffMet | Level Designer |
-| Leonid | TBA | Gameworld Design|
+| Leonid | LV.19 | Gameworld Design|
 | Will | TBA | Lead Programmer |
 | Daniel |NotaProGamer2828| Lead Asset developer |
-| Phill | TBA | Generalist |
+| Phill | akblackandred | Generalist |
 
 ### Table of Contents
 

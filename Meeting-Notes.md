@@ -15,6 +15,6 @@ Discussed the assignment brief amongst the group, and discussed with Simon Scarl
 1. Recreate the Godot Maps with the Level Editor
 
 <u>By Next Week</u>
-* Collect all code from previous assignments ot see what's seful
+* Collect all code from previous assignments to see what's useful
 * Have  everyone install Godot v4.6.3 on their home devices
 * Have everyone comfortable to begin creation of the RaD project

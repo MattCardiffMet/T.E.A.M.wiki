@@ -28,7 +28,7 @@ An in-house engine allows us to borrow only the essential library-based APIs we 
 
 ### Table of Contents
 
-#### Home
+#### [Home](https://github.com/MattCardiffMet/T.E.A.M/wiki)
 #### High Concept and Pitch
 #### Original Game Features
 #### Gameworld and Envbiroment Design

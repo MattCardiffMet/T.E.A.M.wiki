@@ -2,7 +2,7 @@
 
 Welcome to the Totally Awesome, Epic Makers (T.E.A.M) repository wiki for the Rapid Alpha Development cycle of the project.
 
-This Home Page has a general description of what this repository covers, the members of the team and a table of contents with clickable hyperlinks to the relevant pages.
+This Home Page has a general description of what this repository covers, the members of the team and a table of contents with clickable hyperlinks to the relevant pages. There will be no Table of Contents on this page to cover what this document has as this repository has a custom sidebar for that express purpose, as well as navigation.
 
 ### What is this repository for?
 
@@ -25,15 +25,3 @@ An in-house engine allows us to borrow only the essential library-based APIs we 
 | Will | st20313810 | Lead Programmer |
 | Daniel |NotaProGamer2828| Lead Asset developer |
 | Phill | akblackandred | Generalist |
-
-### Table of Contents
-
-#### [Home](https://github.com/MattCardiffMet/T.E.A.M/wiki)
-#### High Concept and Pitch
-#### Original Game Features
-#### Gameworld and Envbiroment Design
-#### Gameplay and Level design
-#### Asset Development and creation
-#### Implementation
-#### Conclusion
-#### Meeting Notes

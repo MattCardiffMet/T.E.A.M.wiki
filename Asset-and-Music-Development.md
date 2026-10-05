@@ -30,6 +30,8 @@ The sprites shown will be modified in the final build to improve accessibility a
 Other changes towards the sprites can be made to make the visuals more faithful towards the game's original concept art and promotional works from the arcade machine/  
 
 
+## Concept art and Arcade Visualisation
+
 ## Music and Sound
 
 

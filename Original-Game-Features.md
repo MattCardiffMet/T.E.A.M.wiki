@@ -4,4 +4,5 @@ The original version of Gauntlet can be found and played [here](https://archive.
 
 ## References
 Gauntlet. (1985). PC [Game]. Atari Games.
+
 Internet Arcade (2014) Gauntlet : Atari games : Free borrow & streaming, Internet Archive. Available at: https://archive.org/details/arcade_gauntlet (Accessed: 05 October 2026).

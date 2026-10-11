@@ -6,6 +6,5 @@
 ## [[Level Design]]
 ## [[Asset and Music Development]]
 ## [[UI Design]]
-## [[Testing]]
 ## [[Issues List]]
 ## [[Meeting Notes]]

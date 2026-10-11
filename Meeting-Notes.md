@@ -1,5 +1,12 @@
 ## 28/09/2026
 
+**Members in meeting:**
+- Matthew
+- Will
+- Dan
+- Paul
+- Leonid
+
 Discussed the assignment brief amongst the group, and discussed with Simon Scarle that we must create a Github for our Rapid Alpha Development Prototype (RaD).
 
 <u>Concrete Descisions</u>
@@ -18,3 +25,19 @@ Discussed the assignment brief amongst the group, and discussed with Simon Scarl
 * Collect all code from previous assignments to see what's useful
 * Have  everyone install Godot v4.6.3 on their home devices
 * Have everyone comfortable to begin creation of the RaD project
+
+## 05/10/2026
+
+**Members in meeting:**
+- Matthew
+- Will
+- Dan
+- Paul
+
+Reviewed the code gathered from prior projects and began the creation of the RaD protoype.
+
+Plan for development unchanged
+
+<u> By Next Week </u>
+* Finish the RaD prototype
+* Update the wiki to the extent

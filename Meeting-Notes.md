@@ -40,4 +40,4 @@ Plan for development unchanged
 
 <u> By Next Week </u>
 * Finish the RaD prototype
-* Update the wiki to the extent
+* Update the wiki to the furthest extent

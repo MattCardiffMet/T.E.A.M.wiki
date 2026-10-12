@@ -25,3 +25,4 @@ An in-house engine allows us to borrow only the essential library-based APIs we 
 | Will | st20313810 | Lead Programmer |
 | Daniel |NotaProGamer2828| Lead Asset developer |
 | Phill | akblackandred | Playtest and Documentation |
+| Maria | draganvid | Playtester |

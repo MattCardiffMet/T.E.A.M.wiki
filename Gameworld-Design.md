@@ -116,9 +116,8 @@ The environment should be readable as one moves through it, the presentation mus
 This is especially vital for a top-down maze in which the player has to make fast directional decisions these principles are just as important for the potential multiplayer modes if it were to go into that direction. The final presentation should be tested in-game to make sure the principles hold at the actual in-game scale, something which appears readable in a large image may not hold at the actual resolution and scale.
 
 ## References
+Gauntlet (1985) sprite sheets and graphics ripping tutorial GitHub. Available at: https://github.com/mbeisser1/gauntlet-mame-gfx (Accessed 12/10/2026)
 
-https://github.com/mbeisser1/gauntlet-mame-gfx
+David Houchin. Available at:https://davidhouchin.com/posts/gauntlet/ (Accessed 12/10/2026)
 
-https://davidhouchin.com/posts/gauntlet/
-
-https://gamesdb.launchbox-app.com/games/images/7537-gauntlet
+Gauntlet Images. LaunchBox Games Database. Available at: https://gamesdb.launchbox-app.com/games/images/7537-gauntlet (Accessed 12/10/2026)

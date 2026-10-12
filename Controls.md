@@ -1,16 +1,16 @@
 The control scheme for this build is simple, as follows:
 
 <img width="200" alt="Arrow Keys" src="https://github.com/user-attachments/assets/7def0d0b-c67f-4f05-ac84-3a0943107230" />
-Use the arrow keys to navigate the menu<br/>
+Use the arrow keys to navigate the menu<br/><br/>
 
 <img width="200" alt="Enter Key" src="https://github.com/user-attachments/assets/75100610-6e41-4213-8ff1-2ae7d10d2642" />
-Use the enter key to select a menu option<br/>
+Use the enter key to select a menu option<br/><br/>
 
 <img width="200" alt="WASD Keys" src="https://github.com/user-attachments/assets/f5a43c30-70f3-4d7a-92dd-5c256bda43d2" />
-Use the WASD keys to move your player in the game<br/>
+Use the WASD keys to move your player in the game<br/><br/>
 
 <img width="200" alt="Space Key" src="https://github.com/user-attachments/assets/5bac53c7-10fe-405f-9c46-5984e71ac8b0" />
-Use the space bar to attack<br/>
+Use the space bar to attack<br/><br/>
 
 <img width="200" alt="Left Mouse Button" src="https://github.com/user-attachments/assets/99f6f36d-3ab0-4470-ad7b-e745a070150c" />
-Use the left mouse button to attack<br/>
+Use the left mouse button to attack<br/><br/>

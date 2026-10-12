@@ -24,6 +24,8 @@ Use the space bar to attack<br/><br/>
 Figure 6: Left Mouse Button (Pinterest, 2024)<br/>
 Use the left mouse button to attack<br/><br/>
 
+We also have full controller support, with d-pad used in the menus in place of the arrow keys, the left stick in the game in place of WASD, the left face button to shoot in place of the space key or left mouse buttons, and the bottom and right face buttons in the menu in place of enter and escape keys respectively.
+
 ## References
 Computer mouse outline drawing vector: How to draw a gaming mouse, gaming mouse sketch, printable computer mouse template (2024) Pinterest. Available at: https://in.pinterest.com/pin/computer-mouse-outline-drawing-vector--68750331806197798/ (Accessed: 12 October 2026).
 

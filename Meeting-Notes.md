@@ -50,6 +50,9 @@ Plan for development unchanged
 - Dan
 - Paul
 - Leonid
+- Maria
+
+Maria has joined the group.
 
 Due to the effiencey of creating of the RaD Prototype, features that were planned for the Vertical Slice have been added earlier.
 
@@ -58,3 +61,5 @@ Plan for development unchanged.
 <u> By the end of the day </u>
 
 * Finish the wiki
+* Complete Testing
+* Allocate Marks

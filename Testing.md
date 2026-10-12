@@ -19,3 +19,8 @@ Weapons in the game are bugged and showing only in one way throwing. But in situ
 
 
 Repository 3 and 4, original screenshot "a bug with weapon"
+
+In level 3 enemies are on the same level and deal damage to the character, regardless of the fact that they are bunched up in a line at the bottom.
+
+<img width="1138" height="644" alt="Screenshot 2026-10-12 154029" src="https://github.com/user-attachments/assets/0ae1ef23-64aa-4902-8102-ddbcae8de976" />
+Repository 5, original screenshot "bug with enemies on lvl 3"

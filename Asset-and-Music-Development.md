@@ -1,6 +1,7 @@
 ## Prototype
 ### Player characters Assets
 The assets shown are directly ripped from the Arcade ROM of Gauntlet sourced from Matt Beisser and will be used as a basis for the project as a whole.
+
 <img width="552" height="527" alt="all-player" src="https://github.com/user-attachments/assets/1fe120b2-00f3-4440-8e2c-9df2ed55b6c5" />
 
 The Alpha Build of the Project will use The Elf Sprite as the core Player as it uses less images to animate compared to the rest of the cast improving development time marginally.

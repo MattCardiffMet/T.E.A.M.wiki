@@ -7,7 +7,7 @@ Repository 1 , original screenshot "a bug involving a cluster of enemies"
 
 
 
-Because of that also character can't move anywhere on WASD
+Because of that also character can't move anywhere on WASD. Also, when enemies surround the main character, they cause his attack to glitch, preventing him from attacking or dealing damage to them.
 
 <img width="1153" height="690" alt="image" src="https://github.com/user-attachments/assets/358c3b83-25fa-4ad3-984e-0b6c405aacac" />
 

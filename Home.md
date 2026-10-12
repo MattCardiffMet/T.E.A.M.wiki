@@ -24,4 +24,4 @@ An in-house engine allows us to borrow only the essential library-based APIs we 
 | Leonid | LV.19 | Gameworld Design|
 | Will | st20313810 | Lead Programmer |
 | Daniel |NotaProGamer2828| Lead Asset developer |
-| Phill | akblackandred | Generalist |
+| Phill | akblackandred | Playtest and Documentation |

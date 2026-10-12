@@ -15,6 +15,7 @@ Repository 2 , original screenshot "a bug that occurs when enemies surround the 
 
 Weapons in the game are bugged and showing only in one way throwing. But in situation with "Thor", his weapon showing different when he turn left or right 
 <img width="690" height="242" alt="image" src="https://github.com/user-attachments/assets/34689d86-f494-4d52-87ea-21cd044ed095" />
+<img width="699" height="472" alt="Screenshot 2026-10-12 153356" src="https://github.com/user-attachments/assets/00eb3af9-b461-4765-a143-2becf37617c1" />
 
-<img width="1153" height="690" alt="Screenshot 2026-10-12 144825" src="https://github.com/user-attachments/assets/5e401051-2084-4fde-90e5-945d5b84a246" />
+
 Repository 3 and 4, original screenshot "a bug with weapon"

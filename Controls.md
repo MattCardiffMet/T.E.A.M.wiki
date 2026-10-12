@@ -6,6 +6,9 @@ Use the arrow keys to navigate the menu<br/><br/>
 <img width="200" alt="Enter Key" src="https://github.com/user-attachments/assets/75100610-6e41-4213-8ff1-2ae7d10d2642" />
 Use the enter key to select a menu option<br/><br/>
 
+<img width="200" alt="Escape Key" src="https://github.com/user-attachments/assets/f42f5e2e-914b-4cb3-abf4-964bbce94f29" />
+Use the escape key to go back in the menu<br/><br/>
+
 <img width="200" alt="WASD Keys" src="https://github.com/user-attachments/assets/f5a43c30-70f3-4d7a-92dd-5c256bda43d2" />
 Use the WASD keys to move your player in the game<br/><br/>
 

@@ -41,3 +41,20 @@ Plan for development unchanged
 <u> By Next Week </u>
 * Finish the RaD prototype
 * Update the wiki to the furthest extent
+
+## 12/10/2026
+
+**Members in meeting:**
+- Matthew
+- Will
+- Dan
+- Paul
+- Leonid
+
+Due to the effiencey of creating of the RaD Prototype, features that were planned for the Vertical Slice have been added earlier.
+
+Plan for development unchanged.
+
+<u> By the end of the day </u>
+
+* Finish the wiki

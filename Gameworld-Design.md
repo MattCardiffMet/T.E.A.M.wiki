@@ -1,1 +1,124 @@
-To be edited
+## Original Gauntlet
+
+There are three aspects that the original stands out for, and that we want to utilise for our own concept. The maze as a foundation, the corridors, junctions, dead ends, and alternative routes that constitute a basic level layout. Readability, being able to discern walls, floor, doors, and objects on the move, without being prompted to do so. The connection to gameplay, the level layout and the object placement dictate the type of progression a level offers.
+
+These three aspects are our focal point in building our world concept.
+
+
+<img src="https://github.com/user-attachments/assets/3c204434-05b4-49c6-a989-30f17b664bd2" />
+
+Reference 1. Original Gauntlet (1985): maze structure and visual separation of walkable and non-walkable areas.
+
+---
+
+## World Concept
+
+For Gauntlet the proposed direction is an ancient underground complex of stone corridors, sealed halls and interconnecting passages.
+
+We do not want to propose a complicated mythology; we want the player to feel that they are exploring one cohesive system of ancient underground structures, and the feeling of exploration and progression forward is the most important part. This is our own take on the visual direction of the game, and not necessarily the attempt to recreate the "original" history, as there is none.
+
+The feeling of antiquity is achieved by the architectural shapes, repeated stonework, and the restrained use of decorative elements, all of which serve to provide the player with a feeling of a coherent space in which they do not lose track of the level structure and the points of interaction.
+
+The idae is to be based on the concept of an interconnected system of ancient underground structures, with the maze structure at its core.
+
+The idea is based on the concept of an interconnected system of ancient underground structures, with the maze structure at its core.
+
+<img src="https://private-user-images.githubusercontent.com/145660598/671384625-7ee19eed-f1cd-4cf8-a676-fe3de005dbd0.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTE4MTQwOTYsIm5iZiI6MTc5MTgxMzc5NiwicGF0aCI6Ii8xNDU2NjA1OTgvNjcxMzg0NjI1LTdlZTE5ZWVkLWYxY2QtNGNmOC1hNjc2LWZlM2RlMDA1ZGJkMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMDEyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTAxMlQxNDAzMTZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05NTMwM2YzYmI3NjdjNDZiZDYzOTkwYWE3YjY1MmZjZTE0ZGIxNjQyNjhlMDdhMDBhN2E5MTZlNmRhZGQ2NWRkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.QMnmPDFjjJTk3bavgAgNQSDbH3QpVdQJ2gSRLRG8Qb0" />
+
+Reference 2. Architectural references for the visual identity of the underground complex.
+
+### Character of the Environment
+
+The environment should convey three qualities:
+
+1 Age, the architectural forms and use of stonework suggest a complex that has been abandoned for centuries.
+
+2 Structure, the repetition of elements ties the complex togehter, making it one interconnected system of halls and chambers.
+
+3 Exploration, the use of corridors, halls and interconnecting passages to define the space as an environment the player can gradually uncover.
+
+The character is defined by the composition of the levels first, and the degree to which the environment can utilise its own tools to convey these ideas without getting bogged down in superficial detail is secondary.
+
+### Narrative Approach
+
+The original Gauntlet has virtually no story, you are just thrown into the dungeon with little or no background information. We want to follow this approach, which is why the story is not part of our game, the key elements we have decided to exclude are cutscenes, dialogues, and a pervasive plot.
+
+The only way to get any story is to explore the complex, it is old and dilapidated, and the reason for its existence has to be discovered by the player. We think that this approach is much better, as it puts more emphasis on the game’s core loop, which is the exploration of the maze, combat encounters, and upgrades.
+
+### Difference from the Original
+
+We ain't tryin' to recreate the original Gauntlet as it was. We want to capture the feeling of dungeon crawling and the general structure of the maze, but give the project its own unique look.
+
+It was designed for an arcade machine that wanted to keeep you playing and spending your cash, the prototype we're developing is about providing a true gameplay experience and a readable world, and this attitude carries through to style too.
+
+## Visual Style
+
+The style should reflect the roots of the project in the area of arcade games, and the environment should be readable at a scale of real in-game world, the details that do not serve to help the perception of the world should be omitted.
+
+<img src="https://megadrive-emulator.com/games/images/gauntlet_arcade_version.png" />
+
+Reference 6. Original Gauntlet: visual style
+
+<img width="1156" height="691" alt="image" src="https://github.com/user-attachments/assets/c690b3e8-a034-4633-be18-1568300cf4d1" />" />
+
+Reference 7. T.E.A.M Gauntlet: visual style
+
+### Walls and Floors
+
+Walls and floors should present a distinctive look even in cases when they use similar stone textures.
+
+Walls should have easily perceptible edges and shapes so that the player can distinguish them from floor panels and other surface features. Floors, in their part, should have a cohesive appearance that facilitates movement without getting in the way of the navigation.
+
+If different types of walls are used within one level, connections between them should be seamless. Floor elements should be able to tile together and create expansive surfaces for large rooms and interconnected areas such as corridors.
+
+### Colour Palette
+
+To maintain the readability of the environment and provide a coherent sensation of the space, the game should utilise a reduced colour palette for its representation.
+
+<img src="https://github.com/mbeisser1/gauntlet-mame-gfx/blob/main/docs/img/mame-palette-screenshot-sprites.png?raw=true" />
+Reference 3. Sprite Palette
+
+<img src="https://github.com/mbeisser1/gauntlet-mame-gfx/raw/main/docs/img/mame-palette-screenshot-text.png" />
+Reference 4. Text Palette
+
+<img src="https://github.com/mbeisser1/gauntlet-mame-gfx/raw/main/docs/img/mame-palette-screenshot-playfield.png" />
+Reference 5. Playfield Palette
+
+These are some of the ideas that could be used as a basis for such a palette, but it will have to be created and tested on the prototype to make sure all the necessary objects are readable.
+
+
+## Environment Composition
+
+1 Corridors, dictate the connections within the level and dictate the movement patterns.
+
+2 Rooms, create areas of greater size and provide a variety of layout.
+
+3 Junctions and forks, allow the player to change direction and play a part in dictating the maze structure.
+
+4 Dead ends and enclosed spaces, provide a variety of environment.
+
+5 Doorways and passages, facilitate transitions between connected areas.
+
+6 Architectural details, utilize a limited variety of visual tools to dictate the atmosphere.
+
+These elements should be readable as one stylistic system, the walls of the corridors should transition seamlessly into the walls of the rooms and the architecture of the corners should not differ glaringly from the architecture of the walls and floors.
+
+## Readability and Navigation
+
+The environment should be readable as one moves through it, the presentation must help and not hinder the navigation through it.
+
+1 Clear boundaries, walls should always be clear when compared to the floor.
+2 Consistent shapes, consistent use of repeated elements follows a set of principles which dictate how levels can be created.
+3 Controlled detail, the detailing of surfaces should never get in the way of the gameplay.
+4 Readable transitions, doors and other connections between areas should have a clear appearance.
+5 Consistent object treatment, important objects should have a consistent appearance throughout the game.
+
+This is especially vital for a top-down maze in which the player has to make fast directional decisions these principles are just as important for the potential multiplayer modes if it were to go into that direction. The final presentation should be tested in-game to make sure the principles hold at the actual in-game scale, something which appears readable in a large image may not hold at the actual resolution and scale.
+
+## References
+
+https://github.com/mbeisser1/gauntlet-mame-gfx
+
+https://davidhouchin.com/posts/gauntlet/
+
+https://gamesdb.launchbox-app.com/games/images/7537-gauntlet
